@@ -31,6 +31,7 @@
 
 - ✔ Start a tech YouTube channel or blog
 - ✔ Learn photography and capture top 100 travel moments
+- ✔ Learn to cook 10 family recipes ([see the recipe list](cooking.md))
 
 ## 💖 Giving Back & Social Impact
 
