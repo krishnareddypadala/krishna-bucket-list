@@ -29,7 +29,6 @@
 
 ## 🎭 Passion & Hobbies
 
-- ✔ Master a musical instrument (Guitar/Violin)
 - ✔ Start a tech YouTube channel or blog
 - ✔ Learn photography and capture top 100 travel moments
 - ✔ Read 50 books in a year
