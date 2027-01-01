@@ -4,14 +4,13 @@
 
 - ✔ Earn the CISSP certification by December 2027
 - ✔ Complete my PhD in Cybersecurity 2028
-- ✔ Graduate with an LLB degree and specialize in Cyber Law
-- ✔ Become a mentor for aspiring AI & Cyber Security professionals
+- ✔ Graduate with an LLB degree by 2028 and specialize in Cyber Law
 
 ## 💼 Career & Achievements
 
 - ✔ Land a high-impact cybersecurity leadership role
 - ✔ Contribute to major cybersecurity projects
-- ✔ Write a book on cybersecurity, ethics, and law
+- ✔ Publish 6 research papers in 2027
 
 ## 🌍 Adventure & Travel
 
