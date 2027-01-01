@@ -22,8 +22,6 @@
 
 - ✔ Get weight to 79KG and maintain a healthy lifestyle
 - ✔ Follow a strict gym/walk/exercise routine and build strength for 365 days without missing a single day
-- ✔ Run a marathon
-- ✔ Master yoga for mental and physical well-being
 
 ## 👨‍👩‍👦 Family & Relationships
 
