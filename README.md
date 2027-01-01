@@ -14,7 +14,7 @@
 
 ## 🌍 Adventure & Travel
 
-- ✔ Stay 15 days in Kashi
+- ✔ Stay 10 days in Kashi in 2028
 - ✔ Explore the pyramids of Egypt
 - ✔ Travel to see explore northern lights
 - ✔ Visit Japan and experience its tech culture
