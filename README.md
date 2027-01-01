@@ -26,9 +26,6 @@
 ## 👨‍👩‍👦 Family & Relationships
 
 - ✔ Support my son in his studies and future aspirations
-- ✔ Plan and enjoy memorable vacations with family - 1 or 2 choices from each member
-- ✔ Strengthen bonds with close friends and relatives
-- ✔ Make a meaningful difference in my community
 
 ## 🎭 Passion & Hobbies
 
