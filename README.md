@@ -16,7 +16,6 @@
 
 - ✔ Stay 10 days in Kashi in 2028
 - ✔ See the northern lights in Finnish Lapland with family in August 2029
-- ✔ Visit Japan and experience its tech culture
 - ✔ Go on a road trip across India
 - ✔ Scuba dive in The Great Barrier Reef, Australia
 
