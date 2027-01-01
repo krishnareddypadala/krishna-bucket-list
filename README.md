@@ -21,7 +21,7 @@
 ## 🏋 Health & Fitness
 
 - ✔ Get weight to 79KG and maintain a healthy lifestyle
-- ✔ Follow a strict gym/walk/exercise routine and build strength for 365 days without missing a single day
+- ✔ Complete 300 workout days (gym/walk/exercise) in 2027 and build strength
 
 ## 👨‍👩‍👦 Family & Relationships
 
