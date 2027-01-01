@@ -8,7 +8,7 @@
 
 ## 💼 Career & Achievements
 
-- ✔ Land a high-impact cybersecurity leadership role
+- ✔ Land a high-impact cybersecurity leadership role by January 2028
 - ✔ Contribute to major cybersecurity projects
 - ✔ Publish 6 research papers in 2027
 
