@@ -2,7 +2,7 @@
 
 ## 📚 Personal Growth & Education
 
-- ✔ Earn the CISSP certification in 2025
+- ✔ Earn the CISSP certification by December 2027
 - ✔ Complete my PhD in Cybersecurity 2028
 - ✔ Graduate with an LLB degree and specialize in Cyber Law
 - ✔ Become a mentor for aspiring AI & Cyber Security professionals
