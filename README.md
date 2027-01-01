@@ -34,6 +34,6 @@
 
 ## 💖 Giving Back & Social Impact
 
-- ✔ Mentor students interested in AI & Cybersecurity
+- 🏆 **Achieved:** Mentored 933 past students in AI & Cybersecurity, and still guiding many more active students
 - ✔ Set up a foundation (Sec.Community) for cybersecurity awareness
 - ✔ Support underprivileged students in education
